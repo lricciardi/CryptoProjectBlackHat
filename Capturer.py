@@ -131,5 +131,4 @@ class Capturer:
 				ordered_messages.append(messages["atm"][i+1])
 			if i < len(messages["bank"]):
 				ordered_messages.append(messages["bank"][i])
-		print([m[0] for m in ordered_messages])
 		return ordered_messages
